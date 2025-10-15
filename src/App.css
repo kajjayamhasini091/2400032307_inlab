@@ -1,0 +1,66 @@
+/* App.css */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f6f6f6;
+  margin: 0;
+  padding: 0;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+.calendar-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  max-width: 350px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.calendar-grid > div {
+  padding: 10px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  border-radius: 4px;
+  text-align: center;
+  background-color: #fff;
+  transition: background 0.2s, color 0.2s;
+}
+
+.calendar-grid > div.selected {
+  background-color: #4caf50;
+  color: #fff;
+  border-color: #388e3c;
+}
+
+.event-details {
+  margin-top: 20px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 6px;
+  max-width: 350px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.07);
+}
+
+.event-details h3 {
+  margin-top: 0;
+  color: #4caf50;
+}
+
+.event-details p {
+  margin-bottom: 8px;
+}
